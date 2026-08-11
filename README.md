@@ -1,5 +1,5 @@
 <h1 align="center">Aarif Mohi ud din Bhat</h1>
-<h3 align="center">Site Reliability Engineer building toward Platform Engineering & AIOps</h3>
+<h3 align="center">Site Reliability Engineer | Production Reliability by Day, AIOps by Build</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aarif-mohiu-ddin-87a0ab214">
@@ -15,11 +15,11 @@
 
 ## 👋 About Me
 
-I'm a Site Reliability Engineer with 2+ years of hands-on experience keeping cloud-native, production infrastructure reliable across Telecom, Enterprise, and SaaS environments — including work supporting global clients like AT&T and TELUS. My day-to-day is monitoring, incident response, root cause analysis, and automating operational workflows with Python and Bash across Kubernetes-based systems.
+I'm a Site Reliability Engineer with 2+ years keeping production infrastructure reliable for global Telecom and Enterprise clients — including AT&T and TELUS — through monitoring, incident response, root cause analysis, and Python/Bash automation on Kubernetes-based systems. That's my day job, and it's real, not a portfolio exercise.
 
-Alongside SRE, I've been building a second layer of skill in **Python, data analytics, and applied AI/deep learning** — and I'm now combining both directions toward **AIOps**: using data and machine learning to make monitoring, incident detection, and root cause analysis smarter. I'm early in that combination and building it in public through the projects below, rather than claiming production AIOps experience I don't yet have.
+Outside of that, I'm building a second layer of skill — Python, data analytics, and applied deep learning (two shipped projects below) — and pointing it at **AIOps**: using data and ML to make monitoring, incident detection, and root cause analysis smarter. I'm early in combining the two, and this GitHub is where I build that combination in the open, one real repo at a time, rather than claim AIOps experience I don't have yet.
 
-**Currently:** Deepening my Kubernetes expertise and building AIOps-focused projects that connect observability data with ML-based analysis.
+**Right now:** turning my day-to-day SRE stack (Prometheus, Grafana, Kubernetes) into public, runnable infrastructure projects — starting with an observability stack.
 
 ---
 
@@ -37,7 +37,6 @@ To grow into a **Platform / SRE / AIOps / MLOps engineering role** where I can a
 ### Cloud
 `AWS (EKS, EC2)` `GCP (exposure)` `Azure (exposure)` `VMware`
 
-
 ### Infrastructure as Code & Automation
 `Terraform` `GitOps` `Python` `Bash / Shell Scripting`
 
@@ -45,14 +44,12 @@ To grow into a **Platform / SRE / AIOps / MLOps engineering role** where I can a
 `Prometheus` `Grafana` `Loki` `Kibana / ELK Stack` `Instana` `Nagios`
 `Metrics` `Logs` `Alerting Rules & Thresholds` `SLI / SLO Design`
 
-
 ### Programming & Data
 `Python` `Bash` `SQL`
 `Data Analysis` `Pandas` `NumPy` `Matplotlib` `Scikit-learn`
 
 ### AI / Machine Learning / Deep Learning
 `Python ML Ecosystem` `TensorFlow` `Keras` `OpenCV` `CNNs` `Transfer Learning`
-
 
 ### AIOps — In Progress
 Actively exploring how AI/ML techniques apply to reliability engineering:
@@ -68,17 +65,20 @@ Actively exploring how AI/ML techniques apply to reliability engineering:
 
 ## 🚀 Featured Projects
 
-> Projects marked ✅ are built. Projects marked 🔜 are on my roadmap — see [90-Day Roadmap](#-building-in-public) below.
+**Shipped:**
 
-| Project | Description | Stack | Status |
-|---|---|---|---|
-| **Alzheimer's Disease Detection (MRI)** | 2D/3D CNN + RNN model with transfer learning for MRI-based classification, achieving 96.88% accuracy | Python, TensorFlow, Keras | ✅ |
-| **Real-Time Gender & Age Prediction** | CNN inference system for real-time simultaneous gender and age prediction | Python, TensorFlow, Keras, OpenCV | ✅ |
-| **Kubernetes Reliability Lab** | Self-hosted K8s cluster with chaos-testing and self-healing configs to practice SRE fundamentals | Kubernetes, Docker, Helm | 🔜 |
-| **Observability Stack (Prometheus + Grafana + Loki)** | End-to-end monitoring/logging/alerting stack deployed as code | Prometheus, Grafana, Loki, Terraform | 🔜 |
-| **Python Infrastructure Automation Toolkit** | CLI tools for common ops tasks (health checks, log parsing, alert triage) | Python, Bash | 🔜 |
-| **AIOps Anomaly Detection System** | ML model that flags anomalies in synthetic metrics/log data, feeding into an alerting pipeline | Python, scikit-learn, Prometheus | 🔜 |
-| **AI-Powered SRE Incident Assistant (Flagship)** | Combines observability data with ML to detect anomalies, correlate alerts, summarize incidents, and suggest remediation | Python, ML, Prometheus, Grafana | 🔜 |
+| Project | Description | Stack |
+|---|---|---|
+| **Alzheimer's Disease Detection (MRI)** | 2D/3D CNN + RNN model with transfer learning for MRI-based classification, achieving 96.88% accuracy | Python, TensorFlow, Keras |
+| **Real-Time Gender & Age Prediction** | CNN inference system for real-time simultaneous gender and age prediction | Python, TensorFlow, Keras, OpenCV |
+
+**Building next** *(bringing my day-to-day SRE stack into public repos)*:
+
+| Project | Description | Stack |
+|---|---|---|
+| **Observability Stack (Prometheus + Grafana + Loki)** | End-to-end monitoring/logging/alerting stack deployed as code | Prometheus, Grafana, Loki, Terraform |
+| **Kubernetes Reliability Lab** | Self-hosted K8s cluster with chaos-testing and self-healing configs to practice SRE fundamentals | Kubernetes, Docker, Helm |
+| **AIOps Anomaly Detection System** | ML model flagging anomalies in metrics/log data, feeding an alerting pipeline | Python, Scikit-learn, Prometheus |
 
 
 
@@ -104,12 +104,6 @@ Actively exploring how AI/ML techniques apply to reliability engineering:
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=aarifbhat-0&hide_border=true" />
 </p>
-
----
-
-## 🗺️ Building in Public
-
-I'm running a structured roadmap to grow from SRE fundamentals → Cloud/Kubernetes/Observability → AIOps, publishing each project as I complete it. 
 
 ---
 
