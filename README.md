@@ -19,13 +19,13 @@ I'm a Site Reliability Engineer with 2+ years of hands-on experience keeping clo
 
 Alongside SRE, I've been building a second layer of skill in **Python, data analytics, and applied AI/deep learning** — and I'm now combining both directions toward **AIOps**: using data and machine learning to make monitoring, incident detection, and root cause analysis smarter. I'm early in that combination and building it in public through the projects below, rather than claiming production AIOps experience I don't yet have.
 
-**Currently:** Deepening my Kubernetes expertise (CKA in progress) and building AIOps-focused projects that connect observability data with ML-based analysis.
+**Currently:** Deepening my Kubernetes expertise and building AIOps-focused projects that connect observability data with ML-based analysis.
 
 ---
 
 ## 🎯 Career Objective
 
-To grow into a **Platform / SRE engineering role** where I can apply reliability engineering fundamentals, automation, and — increasingly — data-driven and AI-assisted approaches to keep large-scale systems observable, resilient, and self-improving.
+To grow into a **Platform / SRE / AIOps / MLOps engineering role** where I can apply reliability engineering fundamentals, automation, and — increasingly — data-driven and AI-assisted approaches to keep large-scale systems observable, resilient, and self-improving.
 
 ---
 
@@ -36,21 +36,19 @@ To grow into a **Platform / SRE engineering role** where I can apply reliability
 
 ### Cloud
 `AWS (EKS, EC2)` `GCP (exposure)` `Azure (exposure)` `VMware`
-`[ADD YOUR CLOUD SERVICES — e.g. specific AWS services you've used hands-on, any cloud certifications]`
+
 
 ### Infrastructure as Code & Automation
 `Terraform` `GitOps` `Python` `Bash / Shell Scripting`
-`[ADD CONFIGURATION-MANAGEMENT TOOLS IF USED — e.g. Ansible]`
 
 ### Observability & Monitoring
 `Prometheus` `Grafana` `Loki` `Kibana / ELK Stack` `Instana` `Nagios`
 `Metrics` `Logs` `Alerting Rules & Thresholds` `SLI / SLO Design`
-`[ADD OpenTelemetry OR OTHER TOOLS IF USED]`
+
 
 ### Programming & Data
-`Python` `Bash`
-`[ADD SQL / OTHER LANGUAGES IF USED]`
-`Data Analysis` `[ADD SPECIFIC DATA TOOLS — e.g. Pandas, NumPy]`
+`Python` `Bash` `SQL`
+`Data Analysis` `Pandas` `NumPy` `Matplotlib` `Scikit-learn`
 
 ### AI / Machine Learning / Deep Learning
 `Python ML Ecosystem` `TensorFlow` `Keras` `OpenCV` `CNNs` `Transfer Learning`
@@ -82,7 +80,7 @@ Actively exploring how AI/ML techniques apply to reliability engineering:
 | **AIOps Anomaly Detection System** | ML model that flags anomalies in synthetic metrics/log data, feeding into an alerting pipeline | Python, scikit-learn, Prometheus | 🔜 |
 | **AI-Powered SRE Incident Assistant (Flagship)** | Combines observability data with ML to detect anomalies, correlate alerts, summarize incidents, and suggest remediation | Python, ML, Prometheus, Grafana | 🔜 |
 
-`[ADD REPOSITORY LINKS AS YOU PUBLISH EACH PROJECT]`
+
 
 ---
 
@@ -111,7 +109,7 @@ Actively exploring how AI/ML techniques apply to reliability engineering:
 
 ## 🗺️ Building in Public
 
-I'm running a structured roadmap to grow from SRE fundamentals → Cloud/Kubernetes/Observability → AIOps, publishing each project as I complete it. Follow along here or connect on LinkedIn to see progress.
+I'm running a structured roadmap to grow from SRE fundamentals → Cloud/Kubernetes/Observability → AIOps, publishing each project as I complete it. 
 
 ---
 
@@ -119,7 +117,6 @@ I'm running a structured roadmap to grow from SRE fundamentals → Cloud/Kuberne
 
 - **Email:** harifmohiuddin000@gmail.com
 - **LinkedIn:** [linkedin.com/in/aarif-mohiu-ddin-87a0ab214](https://www.linkedin.com/in/aarif-mohiu-ddin-87a0ab214)
-- **Portfolio:** `[ADD YOUR PORTFOLIO WEBSITE URL ONCE LIVE]`
 
 ---
 
