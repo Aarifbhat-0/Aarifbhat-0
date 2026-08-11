@@ -15,11 +15,11 @@
 
 ## 👋 About Me
 
-I'm a Site Reliability Engineer with 2+ years keeping production infrastructure reliable for global Telecom and Enterprise clients — including AT&T and TELUS — through monitoring, incident response, root cause analysis, and Python/Bash automation on Kubernetes-based systems. That's my day job, and it's real, not a portfolio exercise.
+I'm a Site Reliability Engineer with 2+ years keeping production infrastructure reliable for global Telecom and Enterprise clients — including AT&T and TELUS. Kubernetes-based systems, monitoring, and incident response are my daily work, not occasional exposure: I run Prometheus/Grafana alerting on Kubernetes-hosted services, and root cause analysis after an incident is a routine part of my week, not a one-off. That's my day job, and it's real, not a portfolio exercise.
 
 Outside of that, I'm building a second layer of skill — Python, data analytics, and applied deep learning (two shipped projects below) — and pointing it at **AIOps**: using data and ML to make monitoring, incident detection, and root cause analysis smarter. I'm early in combining the two, and this GitHub is where I build that combination in the open, one real repo at a time, rather than claim AIOps experience I don't have yet.
 
-**Right now:** turning my day-to-day SRE stack (Prometheus, Grafana, Kubernetes) into public, runnable infrastructure projects — starting with an observability stack.
+**Right now:** publishing the Prometheus/Grafana/Kubernetes stack I already work with daily as runnable, public infrastructure projects — starting with an observability stack.
 
 ---
 
@@ -32,7 +32,7 @@ To grow into a **Platform / SRE / AIOps / MLOps engineering role** where I can a
 ## 🛠️ Technical Skills
 
 ### SRE & DevOps
-`Linux Administration` `Incident Response & RCA` `Blameless Postmortems` `SLA / SLO / Error Budgets` `MTTR Reduction` `Docker` `Kubernetes` `Helm` `Git / GitHub` `Change & Release Support`
+`Linux Administration` `Kubernetes` `Incident Response & RCA` `Blameless Postmortems` `SLA / SLO / Error Budgets` `MTTR Reduction` `Docker` `Helm` `Git / GitHub` `Change & Release Support`
 
 ### Cloud
 `AWS (EKS, EC2)` `GCP (exposure)` `Azure (exposure)` `VMware`
