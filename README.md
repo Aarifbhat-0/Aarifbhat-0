@@ -52,7 +52,7 @@ To grow into a **Platform / SRE / AIOps / MLOps engineering role** where I can a
 
 ### AI / Machine Learning / Deep Learning
 `Python ML Ecosystem` `TensorFlow` `Keras` `OpenCV` `CNNs` `Transfer Learning`
-*(Applied in personal projects — see Featured Projects below)*
+
 
 ### AIOps — In Progress
 Actively exploring how AI/ML techniques apply to reliability engineering:
